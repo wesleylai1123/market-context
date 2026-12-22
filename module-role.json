@@ -1,0 +1,16 @@
+{
+  "metadata_version": 1,
+  "role": "market",
+  "repository": "wesleylai1123/market-context",
+  "repository_url": "https://github.com/wesleylai1123/market-context",
+  "visibility": "public",
+  "parent_repository_url": "https://github.com/wesleylai1123/research-platform",
+  "description": "Macro, market context and regime data service",
+  "legacy_repository_aliases": ["market-temperature-dashboard"],
+  "entrypoints": {
+    "regime_service": "export_market_regime.py",
+    "factor_collection": "fetch_data.py",
+    "optional_dashboard": "index.html"
+  },
+  "compatibility": "Existing environment and checkout aliases, Python packages and versioned contract identities remain unchanged."
+}

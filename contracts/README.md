@@ -2,6 +2,16 @@
 
 This repository is the canonical owner of `MarketRegimeV1`.
 
+The public repository is now [market-context](https://github.com/wesleylai1123/market-context),
+the stable `market` module of [research-platform](https://github.com/wesleylai1123/research-platform).
+It provides macro/context/regime data; the interactive dashboard is an optional
+entrypoint. Current metadata lives in [module-role.json](../module-role.json).
+
+The repository rename leaves the schema `$id` and `x-contract-owner`
+(`wesleylai1123/market-temperature-dashboard`), all schema bytes, existing examples
+and captured snapshots unchanged. Historical identity labels are compatibility
+identifiers, while current operational links use the new repository names.
+
 - `available_at` is the earliest timestamp a backtest may consume the regime.
 - Raw values and normalized scores are both required, preserving explainability.
 - `config_version`, weights, thresholds, and per-source freshness make the result reproducible.
@@ -14,7 +24,10 @@ pip install "jsonschema>=4.23,<5" "rfc3339-validator==0.1.4"
 python contract_tests/validate_contracts.py --report artifacts/contract-compatibility.html
 ```
 
-`invest_backtest` keeps a consumer snapshot of this schema and consumes JSON artifacts only.
+[research-engine](https://github.com/wesleylai1123/research-engine) (formerly
+`invest_backtest`, private, stable role `engine`) keeps a consumer snapshot of this
+schema and consumes JSON artifacts only. Public CI validates this producer locally
+without requiring private engine source.
 
 ## Offline regime export
 
