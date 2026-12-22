@@ -1,4 +1,25 @@
-# 市場溫度儀表板 · Market Temperature Dashboard
+# market-context · 市場情境與總經服務
+
+本 repository 是 [research-platform](https://github.com/wesleylai1123/research-platform)
+的公開市場情境模組（穩定角色 `market`），提供總經因子、市場情境與 `MarketRegimeV1`
+JSON 匯出，供研究與回測服務使用。整合產品請從上層 repository 開始；模組身分見
+[module-role.json](module-role.json)。原 repository 名稱為 `market-temperature-dashboard`。
+
+跨模組入口是 `export_market_regime.py`；[匯出與契約指南](contracts/README.md#offline-regime-export)
+說明固定快照、可用時間、資料新鮮度及 manifest。匯出只需 Python 標準函式庫：
+
+```bash
+python export_market_regime.py --input data.json --market TW \
+  --captured-at 2026-10-04T01:00:00Z --as-of 2026-10-05T01:00:00Z \
+  --output artifacts/market-regimes.json
+```
+
+既有環境變數、本機 checkout 目錄別名與版本化契約身分維持相容。JSON Schema 的
+`$id`、`x-contract-owner` 及既有樣本保留原名，對照見[契約指南](contracts/README.md)。
+
+## 可選入口：市場溫度儀表板
+
+`index.html` 保留為這個模組的互動檢視入口；下方說明儀表板與既有訊號驗證回測的操作。
 
 一個**規則化、可解釋**的多因子分數卡，回答「現在該偏積極還是防禦」——而不是預測點位。台股、美股各算一套，再彙總成總燈號。
 

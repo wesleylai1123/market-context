@@ -1,5 +1,9 @@
 # 回測：市場溫度分數訊號是否有效？
 
+這是 `market-context` 內保留的市場訊號驗證入口；本模組的主要角色是提供總經與市場情境。
+整合研究產品請從 [research-platform](https://github.com/wesleylai1123/research-platform)
+開始，跨模組 JSON 匯出見[契約指南](../contracts/README.md)。
+
 用 **vectorbt** 驗證儀表板那套燈號：把合成分數當作「股票目標權重」做月度再平衡，
 對比 100% 買進持有，看歷史上能不能**用較小的回撤換取相近報酬**（風險調整後更好）。
 
