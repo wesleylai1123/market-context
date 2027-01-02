@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:00:23Z",
+  "updated_at": "2027-01-02T02:49:27Z",
   "note": "種子數據。GitHub Actions 會以 fetch_data.py 更新 value/stale/updated_at；其餘欄位(desc/cal/invert…)由人維護。",
   "dimensions": [
     "valuation",
@@ -42,7 +42,7 @@
         },
         "sentiment": {
           "label": "情緒 · CNN 恐懼貪婪",
-          "value": 40.8,
+          "value": 40.7,
           "unit": "",
           "cal_min": 0,
           "cal_max": 100,
@@ -66,7 +66,7 @@
             69.2286,
             69.5143
           ],
-          "source_timestamp": "2027-01-01T03:00:08Z"
+          "source_timestamp": "2027-01-02T02:49:15Z"
         },
         "cycle": {
           "label": "景氣 · 殖利率曲線 10Y–2Y",
@@ -710,7 +710,7 @@
             31.66,
             32.23
           ],
-          "source_timestamp": "2027-01-01T03:00:18Z"
+          "source_timestamp": "2027-01-02T02:49:24Z"
         },
         "sentiment": {
           "label": "情緒 · 融資餘額",
@@ -923,7 +923,7 @@
             5563.5965,
             5570.2795
           ],
-          "source_timestamp": "2027-01-01T03:00:19Z"
+          "source_timestamp": "2027-01-02T02:49:25Z"
         },
         "cycle": {
           "label": "景氣 · 國發會景氣對策信號",
@@ -1136,7 +1136,7 @@
             41.0,
             41.0
           ],
-          "source_timestamp": "2027-01-01T03:00:21Z"
+          "source_timestamp": "2027-01-02T02:49:26Z"
         },
         "rate": {
           "label": "資金 · 外資買賣超",
